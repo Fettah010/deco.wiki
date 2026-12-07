@@ -1,7 +1,10 @@
-### deco project wiki
+### deco docs
 
 - [[Home]]
-- [[WinGet Submission Policy]]
-- [[v0.8.0 Readiness]]
+- [[Getting Started]]
+- [[Project Setup]]
+- [[Command Reference]]
+- [[Build and Release]]
+- [[Troubleshooting]]
 
-[Repository](https://github.com/Fettah010/deco) · [Roadmap](https://github.com/Fettah010/deco/blob/main/docs/DEVCLI-PLAN.md) · [WinGet PR #498759](https://github.com/microsoft/winget-pkgs/pull/498759)
+[Repository](https://github.com/Fettah010/deco) | [Source documentation](https://github.com/Fettah010/deco/tree/main/docs)
