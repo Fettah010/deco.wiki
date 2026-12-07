@@ -15,8 +15,8 @@ The repository's [full command reference](https://github.com/Fettah010/deco/blob
 | Option | Use |
 |---|---|
 | `--project PATH` | Select an app repository when the current directory is elsewhere |
-| `--format table|json` | Choose human-readable or machine-readable output |
-| `--verbosity quiet|minimal|normal|detailed` | Control output detail |
+| `--format` | Choose `table` or `json` output |
+| `--verbosity` | Choose `quiet`, `minimal`, `normal`, or `detailed` output |
 | `--no-ansi` | Disable ANSI styling |
 | `--dry-run` | Preview a mutation when the specific command supports it |
 
