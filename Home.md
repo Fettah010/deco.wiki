@@ -1,18 +1,39 @@
-# deco project wiki
+# deco documentation
 
-This wiki collects project-level release guidance, policy research, and readiness notes for [DevEcosystem Commander (`deco`)](https://github.com/Fettah010/deco). The source repository and its release artifacts remain the authoritative source for code, version metadata, and shipped behavior.
+**DevEcosystem Commander (`deco`)** is a Windows command-line toolkit for building, validating, and preparing desktop-app releases. It brings project setup, packaging, Windows VM and Sandbox capture, Microsoft Store workflows, and release evidence into one CLI.
 
-## Current status — checked 2026-12-07
+## Start here
 
-- **Current release:** v0.7.0 is published. Repository acceptance notes record the clean-machine install, first-use, updater, and uninstall checks as passed.
-- **WinGet:** PR [microsoft/winget-pkgs#498759](https://github.com/microsoft/winget-pkgs/pull/498759) has all 10 required validation checks and the `license/cla` check passing. The PR is still open and blocked on moderator approval, so WinGet is **not yet accepted or available from the default source**.
-- **v0.8.0:** development may continue, but the milestone is not yet defined in the release plan. Agree its scope and acceptance gates before treating it as a committed release target.
+1. [Install and run deco](Getting-Started).
+2. [Set up an app repository](Project-Setup).
+3. Browse the [command guide](Command-Reference) or run `deco <command> --help` for exact options.
+4. Use [Troubleshooting](Troubleshooting) when a command or prerequisite fails.
 
-## Pages
+## Guides
 
-- [WinGet submission policy and PR #498759](WinGet-Submission-Policy)
-- [v0.8.0 readiness](v0.8.0-Readiness)
+- [Getting started](Getting-Started) — installation, requirements, first commands, and first app-repository setup.
+- [Project setup and configuration](Project-Setup) — `.devcli.json`, `init`, `info`, and scoped `doctor` checks.
+- [Command reference](Command-Reference) — command areas, global options, and links to the full reference.
+- [Build and release workflows](Build-and-Release) — build, validate, capture, and prepare Store submissions.
+- [Troubleshooting](Troubleshooting) — common symptoms and the narrowest useful diagnostic.
 
-## Operating principle
+## What deco helps with
 
-Automated validation, legal contribution requirements, and human moderation are separate gates. Record each as passed, pending, or unverified; never describe a pending external approval as a pass. Recheck live PR state before making a release decision.
+| Area | Examples |
+|---|---|
+| Project setup | Initialize app configuration, inspect resolved settings, check prerequisites |
+| Build and validation | Package MSIX or Velopack builds, run smoke checks, report WACK results |
+| Capture | Capture app screenshots using Hyper-V or Windows Sandbox |
+| Store preparation | Validate listings and screenshots, assemble evidence, stage submission work |
+| Release operations | Run staged Store workflows and integrate with supported release tools |
+
+## Requirements
+
+- Supported Windows 11 x64, version 24H2 (build 26100) or later, within Microsoft's current .NET 10 support matrix.
+- The published direct installer is self-contained; it does not require the .NET runtime or SDK to run.
+- The .NET 10 SDK is needed to install from source or develop `deco`.
+- Hyper-V and Windows Sandbox are optional and required only for their respective capture workflows.
+
+## Documentation sources
+
+This wiki is a user guide. The repository's [README](https://github.com/Fettah010/deco/blob/main/README.md), [`docs/`](https://github.com/Fettah010/deco/tree/main/docs), and command-specific `--help` output remain the detailed source of truth. See the [complete command guide](https://github.com/Fettah010/deco/blob/main/docs/COMMANDS.md), [getting-started guide](https://github.com/Fettah010/deco/blob/main/docs/GETTING-STARTED.md), [Store walkthrough](https://github.com/Fettah010/deco/blob/main/docs/STORE-RELEASE-WALKTHROUGH.md), and [troubleshooting guide](https://github.com/Fettah010/deco/blob/main/docs/TROUBLESHOOTING.md).
